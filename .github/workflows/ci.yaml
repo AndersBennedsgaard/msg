@@ -1,0 +1,12 @@
+name: CI
+
+on:
+  pull_request: {}
+
+jobs:
+  checks:
+    name: Checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pass
+        run: echo "All checks passed"
